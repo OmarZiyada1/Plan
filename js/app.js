@@ -236,7 +236,6 @@
     const c = cookOf(r.id);
     const meta = [typeOf(r).label];
     if (r.protein == null) meta.push(kcalOf(r) + ' سعرة');   // بدون قيم غذائية تبقى السعرات هنا
-    if (r.page) meta.push('ص ' + r.page);
 
     return `
       <div class="back"><button type="button" class="link" data-action="back" data-k="back">رجوع</button></div>
